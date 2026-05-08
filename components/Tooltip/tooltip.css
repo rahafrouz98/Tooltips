@@ -1,0 +1,190 @@
+/*--------------------------------------------------Tooltip----------------------------------------------------*/
+/*------------------------layout------------------*/
+.tooltip {
+    max-width: 384px;
+    position: absolute;
+    display: flex;
+    align-items:start;
+    justify-content: center;
+    padding: .7em;
+    border-radius: 6px;
+    border: none;
+    font-size: 1rem;
+    padding: 1.5em;
+    gap: 1em;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.tooltip::after{
+    content: "";
+    position: absolute;
+    top: 99%;
+    left: 15%;
+    width: 0;
+    height: 0;
+    border-left: 1em solid transparent;
+    border-right: 1em solid transparent;
+}
+.tooltip-close-btn{
+    position: absolute;
+    top: 1.5em;
+    right: 1.5em;
+    font-size: .8rem;
+    height:2em;
+    width:2em;
+    padding:0;
+    text-align: center;
+    display:inline;
+    background-color: transparent;
+    border:none;
+    cursor: pointer;
+   
+}
+.icon-btn{
+    background-color: transparent;
+    padding:0;
+    border:none;
+    cursor: pointer;
+}
+.tooltip-title, .tooltip-content{
+    margin: 0;
+    font-weight: normal;
+}
+.tooltip-title{
+    font-size: .875rem;
+    margin-bottom: .5em;
+
+}
+.tooltip-content{
+    font-size: .75rem;
+}
+/*------------------------colors---------------------*/
+:root{
+    --tooltip-dark-background: #262626;
+    --tooltip-dark-color: white;
+    --tooltip-blue-background: #1E40AF;
+    --tooltip-blue-color: #E8EDFF;
+    --tooltip-green-background: #47AA5D;
+    --tooltip-green-color: white;
+    --tooltip-magenta-background: #A9229B;
+    --tooltip-magenta-color: #FFE9FD;
+    --tooltip-light-background: white;
+    --tooltip-light-color: #111827;
+    --tooltip-lavender-background:#E0E7FF;
+    --tooltip-lavender-color: #1E40AF;
+    --tooltip-pinkish-background: #FFF3FC;
+    --tooltip-pinkish-color: #A9229B;
+    --tooltip-mint-background: #E7FFF3;
+    --tooltip-mint-color: #3C8C4E;
+}
+/*------------------------Dark Theme------------------*/
+.tooltip.dark .tooltip-close-btn {
+    color: var(--tooltip-dark-color);
+}
+.tooltip.dark {
+    background-color: var(--tooltip-dark-background);
+    color: var(--tooltip-dark-color);
+}
+.tooltip.dark::after{
+    border-top: 1em solid var(--tooltip-dark-background);
+}
+.tooltip-icon.dark{
+    stroke:var(--tooltip-dark-color);
+}
+/*------------------------Blue Theme------------------*/
+.tooltip.blue .tooltip-close-btn {
+    color: var(--tooltip-blue-color);
+}
+.tooltip.blue {
+    background-color: var(--tooltip-blue-background);
+    color: var(--tooltip-blue-color);
+}
+.tooltip.blue::after{
+    border-top: 1em solid var(--tooltip-blue-background);
+}
+.tooltip-icon.blue{
+    stroke:var(--tooltip-blue-color);
+}
+/*------------------------Green Theme------------------*/
+.tooltip.green .tooltip-close-btn {
+    color: var(--tooltip-green-color);
+}
+.tooltip.green {
+    background-color: var(--tooltip-green-background);
+    color: var(--tooltip-green-color);
+}
+.tooltip.green::after{
+    border-top: 1em solid var(--tooltip-green-background);
+}
+.tooltip-icon.green{
+    stroke:var(--tooltip-green-color);
+}
+/*------------------------Magenta Theme------------------*/
+.tooltip.magenta .tooltip-close-btn {
+    color: var(--tooltip-magenta-color);
+}
+.tooltip.magenta {
+    background-color: var(--tooltip-magenta-background);
+    color: var(--tooltip-magenta-color);
+}
+.tooltip.magenta::after{
+    border-top: 1em solid var(--tooltip-magenta-background);
+}
+.tooltip-icon.magenta{
+    stroke:var(--tooltip-magenta-color);
+}
+/*------------------------Light Theme------------------*/
+.tooltip.light .tooltip-close-btn {
+    color: var(--tooltip-light-color);
+}       
+.tooltip.light {
+    background-color: var(--tooltip-light-background);
+    color: var(--tooltip-light-color);
+}
+.tooltip.light::after{
+    border-top: 1em solid var(--tooltip-light-background);
+}
+.tooltip-icon.light{
+    stroke:var(--tooltip-light-color);
+}
+/*------------------------Lavender Theme------------------*/
+.tooltip.lavender .tooltip-close-btn {
+    color: var(--tooltip-lavender-color);
+}   
+.tooltip.lavender {
+    background-color: var(--tooltip-lavender-background);
+    color: var(--tooltip-light-color);
+}
+.tooltip.lavender::after{
+    border-top: 1em solid var(--tooltip-lavender-background);
+}
+.tooltip-icon.lavender{
+    stroke:var(--tooltip-light-color);
+}
+/*------------------------Pinkish Theme------------------*/
+.tooltip.pinkish .tooltip-close-btn {
+    color: var(--tooltip-pinkish-color);
+}
+.tooltip.pinkish {
+    background-color: var(--tooltip-pinkish-background);
+    color: var(--tooltip-pinkish-color);
+}
+.tooltip.pinkish::after{
+    border-top: 1em solid var(--tooltip-pinkish-background);
+}
+.tooltip-icon.pinkish{
+    stroke:var(--tooltip-pinkish-color);
+}
+/*------------------------Mint Theme------------------*/
+.tooltip.mint .tooltip-close-btn {
+    color: var(--tooltip-mint-color);
+}   
+.tooltip.mint {
+    background-color: var(--tooltip-mint-background);
+    color: var(--tooltip-mint-color);
+}
+.tooltip.mint::after{
+    border-top: 1em solid var(--tooltip-mint-background);
+}
+.tooltip-icon.mint{
+    stroke:var(--tooltip-mint-color);
+}
